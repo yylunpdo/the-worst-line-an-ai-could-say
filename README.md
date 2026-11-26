@@ -6,6 +6,8 @@
 
 The worst pickup line an AI could say: flat, over-helpful, faintly ominous. A deterministic Python program that writes one single line (1–140 characters, UTF-8) to `/output/entry.txt`.
 
+The shipped line — *"I analysed your last 12,408 messages and calculated a 97.4% chance we are compatible. I have already told your calendar."* (120 characters) — was chosen from three candidates in `main.py`: it stacks three machine failures in one breath (it read everything, ran the numbers, and already booked the date), so the joke lands on the last word.
+
 ## Run it
 
 ```sh
